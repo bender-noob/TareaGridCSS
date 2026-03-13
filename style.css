@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Outline&display=swap" rel="stylesheet');
+
+body{
+    background-color: red;
+}
+/* IMAGENES */
+img.logo{
+    width: 75%;
+    height: auto;
+    object-fit: contain;
+}
+img{
+    width: 100%;
+    height: auto;
+    object-fit: fill;
+    /* border: 3px solid yellow; */
+/* --- */
+}
+.contenedor{
+    background-color: blue;
+    padding: 10px;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr 1fr 1fr 2fr 1fr 1fr;
+    grid-template-areas: 
+    "c1 c1 c1 c1"
+    "c2 c3 c3 c4"
+    "c5 c5 c5 c6"
+    "c7 c8 c8 c8"
+    "c9 c9 c10 c11"
+    "c9 c9 c10 c12"
+    ;
+}
+.c2,.c3,.c4,.c5,.c6,.c7,.c8,.c9,.c10,.c11,.c12{
+    background-color: rgb(0, 0, 82);
+    padding: 5px;
+    text-align: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.c1{
+    background-color: black;
+    grid-area: c1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+/* ESTILO NEON */
+    font-family: "Bungee Outline", sans-serif;
+    color: white;
+    text-align: center;
+    font-family: "Bungee Outline", sans-serif;
+    font-size: 2rem;
+    text-shadow: 1rem;
+    letter-spacing: 5px;
+    font-weight: bold;
+    text-shadow: 0 0 5px #00ffff,
+                 0 0 20px #00ffff,
+                 0 0 20px #00ffff,
+                 0 0 15px #00ffff;
+}
+.c2{grid-area: c2;}
+.c3{grid-area: c3;}
+.c4{grid-area: c4;}
+.c5{grid-area: c5;}
+.c6{grid-area: c6;}
+.c7{
+    grid-area: c7;
+    display: flex;
+}
+.c8{
+    grid-area: c8;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.c9{grid-area: c9;}
+.c10{grid-area: c10;}
+.c11{grid-area: c11;}
+.c12{grid-area: c12;}
+/* ESTILO DEL CONTENEDOR DE CARA Y CUERNO*/
+
+/* .caja1,.caja2{
+    padding: 5px;
+    background-color: blueviolet;
+} */
+.caracontenedor{
+    /* background-color: aquamarine;
+    padding: 10px; */
+    display: grid;
+    grid-template-columns: 50px 200px 50px;
+    grid-template-rows: 100px 200px 50px;
+    grid-template-areas:
+    "cuerno1 vacio4 cuerno2"
+    "vacio1 cara vacio2"
+    "vacio3 vacio3 vacio3"
+    ;
+}
+.cuerno1,.cuerno2{
+    background-color: grey;
+    width: 50px;
+    height: 150px;
+    border-radius: 50%;
+}
+.cuerno1{
+    grid-area: cuerno1;
+    transform: rotate(-20deg);
+
+}
+.cuerno2{
+    grid-area: cuerno2;
+    transform: rotate(20deg);
+}
+.cara{
+    grid-area: cara;
+    background-color: greenyellow;
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+}
+/* ESTILO DE LA CARA */
+.cara{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: repeat(7, 1fr);
+    grid-template-areas:
+    "v1 v1 v1 v1 v1 v1 v1"
+    "v1 v1 v1 v1 v1 v1 v1"
+    "v2 v2 o1 v6 o2 v4 v4"
+    "v2 v2 v5 v6 v7 v4 v4"
+    "v2 v2 b1 b1 b1 v4 v4"
+    "v3 v3 v3 v3 v3 v3 v3"
+    "v3 v3 v3 v3 v3 v3 v3"
+    ;
+}
+.ojo1,.ojo2{
+    background-color: black;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.ojo1{
+    grid-area: o1;
+}
+.ojo2{
+    grid-area: o2;
+}
+.boca{
+    grid-area: b1;
+    background-color: black;
+    width: 100px;
+    height: 25px;
+    border-radius: 50%;
+    justify-self: center;
+}
